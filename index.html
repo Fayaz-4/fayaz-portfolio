@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaik Fayaz Basha | Portfolio</title>
+    <meta name="description" content="Portfolio of Shaik Fayaz Basha, Full Stack Java Developer.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Theme Background Blobs -->
+    <div class="bg-shape bg-shape-1"></div>
+    <div class="bg-shape bg-shape-2"></div>
+
+    <nav>
+        <div class="container nav-container">
+            <a href="#" class="logo">SFB</a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark Mode">
+                <i class="fas fa-sun"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1>Hi, I'm <span class="highlight">Shaik<br>Fayaz Basha</span></h1>
+                    <h2 class="dynamic-text"><span id="typewriter"></span><span class="cursor">|</span></h2>
+                    <p>
+                        Passionate about building responsive web applications using Java, Spring Boot, React, and MySQL. I transform complex problems into elegant, scalable solutions with a strong foundation in real-world application development.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">Let's Talk <i class="fas fa-arrow-right"></i></a>
+                        <a href="#" class="btn btn-outline"><i class="fas fa-download"></i> Download Resume (PDF)</a>
+                    </div>
+                    <div class="social-links">
+                        <span class="social-label">Find me on</span>
+                        <a href="https://github.com/Fayaz-4?tab=overview&from=2026-03-01&to=2026-03-31" aria-label="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/shaik-fayaz-basha-745741354" aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="mailto:shaikfayazbasha936@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <img src="user_photo.jpg" alt="Shaik Fayaz Basha">
+                    </div>
+                    <div class="scroll-indicator">
+                        <span>Scroll to explore</span>
+                        <div class="scroll-arrow"><i class="fas fa-arrow-down"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="badge">About Me</span>
+                    <h2>Passionate about creating <span class="highlight">impactful solutions</span></h2>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>Hello! I'm <strong>Shaik Fayaz Basha</strong>, a final year Computer Science Engineering student with an unwavering passion for technology and innovation.</p>
+                        
+                        <p>My journey in tech started with curiosity about how things work, which evolved into building <span class="highlight-text">full-stack applications</span> and diving deep into <span class="highlight-text">backend development</span>. I believe in writing clean, maintainable code that solves real-world problems.</p>
+                        
+                        <p>When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or designing intuitive user interfaces. I'm particularly excited about the intersection of <span class="highlight-text">web development</span> and software architecture.</p>
+                        
+                        <p>Currently seeking opportunities where I can contribute my skills, learn from industry experts, and make a meaningful impact.</p>
+
+                        <div class="education-card">
+                            <div class="icon-container"><i class="fas fa-graduation-cap"></i></div>
+                            <div>
+                                <span class="ed-label">Education</span>
+                                <h4>B.Tech – Computer Science Engineering (2022 – 2026)</h4>
+                                <p>Sri Venkateswara Engineering College and Technology</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-cards">
+                        <div class="feature-card">
+                            <div class="feature-icon"><i class="fas fa-code"></i></div>
+                            <h4>Full Stack</h4>
+                            <p>End-to-end development</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon"><i class="fas fa-server"></i></div>
+                            <h4>Backend Focus</h4>
+                            <p>Robust APIs and logic</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon"><i class="fas fa-database"></i></div>
+                            <h4>Databases</h4>
+                            <p>Schema design & scaling</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon"><i class="fas fa-lightbulb"></i></div>
+                            <h4>Problem Solver</h4>
+                            <p>Creative solutions</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="highlights" class="highlights">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="badge">Core Competencies</span>
+                    <h2>Technical <span class="highlight">Highlights</span></h2>
+                </div>
+                
+                <div class="highlights-grid">
+                    <div class="highlight-pill">
+                        <div class="pill-icon"><i class="fas fa-server"></i></div>
+                        <span>RESTful API Design & Integration</span>
+                    </div>
+                    <div class="highlight-pill">
+                        <div class="pill-icon"><i class="fas fa-shield-alt"></i></div>
+                        <span>JWT Authentication & Security</span>
+                    </div>
+                    <div class="highlight-pill">
+                        <div class="pill-icon"><i class="fas fa-desktop"></i></div>
+                        <span>Responsive UI Systems</span>
+                    </div>
+                    <div class="highlight-pill">
+                        <div class="pill-icon"><i class="fas fa-exchange-alt"></i></div>
+                        <span>Real-Time State Management</span>
+                    </div>
+                    <div class="highlight-pill">
+                        <div class="pill-icon"><i class="fas fa-database"></i></div>
+                        <span>Database Schema Design</span>
+                    </div>
+                    <div class="highlight-pill">
+                        <div class="pill-icon"><i class="fas fa-rocket"></i></div>
+                        <span>Spring Boot & React Architecture</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Technologies I <span class="highlight">work with</span></h2>
+                    <p>A comprehensive toolkit spanning frontend, backend, databases, and tools.</p>
+                </div>
+                
+                <div class="skills-filter">
+                    <button class="filter-btn active" data-filter="all">All Skills</button>
+                    <button class="filter-btn" data-filter="frontend">Frontend</button>
+                    <button class="filter-btn" data-filter="backend">Backend</button>
+                    <button class="filter-btn" data-filter="database">Database</button>
+                    <button class="filter-btn" data-filter="tools">Tools</button>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-card backend" data-category="backend">
+                        <div class="skill-header">
+                            <span class="skill-name">Java</span>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 90%; background: linear-gradient(90deg, #f89820, #e76f00);"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card backend" data-category="backend">
+                        <div class="skill-header">
+                            <span class="skill-name">Spring Boot</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 85%; background: linear-gradient(90deg, #6db33f, #4d8f28);"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card frontend" data-category="frontend">
+                        <div class="skill-header">
+                            <span class="skill-name">React.js</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 85%; background: linear-gradient(90deg, #61dafb, #21a1f1);"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card frontend" data-category="frontend">
+                        <div class="skill-header">
+                            <span class="skill-name">JavaScript</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 85%; background: linear-gradient(90deg, #f7df1e, #d4b900);"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card frontend" data-category="frontend">
+                        <div class="skill-header">
+                            <span class="skill-name">HTML5</span>
+                            <span class="skill-percentage">90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 90%; background: linear-gradient(90deg, #e34c26, #f06529);"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card frontend" data-category="frontend">
+                        <div class="skill-header">
+                            <span class="skill-name">CSS3</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 85%; background: linear-gradient(90deg, #264de4, #2965f1);"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card database" data-category="database">
+                        <div class="skill-header">
+                            <span class="skill-name">MySQL</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 85%; background: linear-gradient(90deg, #00758f, #f29111);"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card database" data-category="database">
+                        <div class="skill-header">
+                            <span class="skill-name">Oracle SQL</span>
+                            <span class="skill-percentage">75%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 75%; background: linear-gradient(90deg, #f80000, #c00000);"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card database" data-category="database">
+                        <div class="skill-header">
+                            <span class="skill-name">MongoDB</span>
+                            <span class="skill-percentage">70%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 70%; background: linear-gradient(90deg, #47a248, #307531);"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card backend" data-category="backend">
+                        <div class="skill-header">
+                            <span class="skill-name">REST APIs</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 85%; background: linear-gradient(90deg, #a78bfa, #8b5cf6);"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card tools" data-category="tools">
+                        <div class="skill-header">
+                            <span class="skill-name">Git & GitHub</span>
+                            <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 80%; background: linear-gradient(90deg, #f34f29, #333333);"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card tools" data-category="tools">
+                        <div class="skill-header">
+                            <span class="skill-name">Postman</span>
+                            <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 85%; background: linear-gradient(90deg, #ef5b25, #c84110);"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Work that <span class="highlight">matters</span></h2>
+                    <p>A showcase of projects that demonstrate my skills in development, design, and problem-solving.</p>
+                </div>
+
+                <div class="projects-container">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-category-icon"><i class="fas fa-bed"></i></div>
+                            <img src="hotel.png" alt="Hotel Booking System">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-type">Full Stack Web Application</span>
+                            <h3 class="project-title">Hotel Booking System</h3>
+                            <p class="project-description">
+                                A comprehensive full-stack web application designed for seamless hotel room reservations. Integrated with Razorpay for secure simulated payments, featuring robust user authentication, room search, booking management, and cancellation capabilities. Built on a powerful RESTful API architecture.
+                            </p>
+                            <ul class="project-features">
+                                <li><i class="far fa-check-circle"></i> User authentication & management</li>
+                                <li><i class="far fa-check-circle"></i> Room search & booking logic</li>
+                                <li><i class="far fa-check-circle"></i> Razorpay payment integration</li>
+                                <li><i class="far fa-check-circle"></i> RESTful APIs with MySQL</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span>React</span>
+                                <span>Spring Boot</span>
+                                <span>MySQL</span>
+                                <span>Razorpay API</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-code-branch"></i> View Code</a>
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card reverse">
+                        <div class="project-info">
+                            <div class="featured-badge"><i class="fas fa-star"></i> Featured Project</div>
+                            <span class="project-type">Smart Management System</span>
+                            <h3 class="project-title">ParkEase Smart Parking</h3>
+                            <p class="project-description">
+                                An intelligent parking management platform developed to streamline urban parking. Features real-time slot availability tracking, automated allocation, and remote booking. Optimized parking efficiency and significantly reduced congestion through an intuitive React frontend and robust Spring Boot backend.
+                            </p>
+                            <ul class="project-features">
+                                <li><i class="far fa-check-circle"></i> Real-time slot availability</li>
+                                <li><i class="far fa-check-circle"></i> Automated allocation system</li>
+                                <li><i class="far fa-check-circle"></i> Secure remote booking</li>
+                                <li><i class="far fa-check-circle"></i> Optimized routing logic</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span>Java</span>
+                                <span>Spring Boot</span>
+                                <span>React</span>
+                                <span>REST APIs</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fas fa-code-branch"></i> View Code</a>
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            </div>
+                        </div>
+                        <div class="project-image">
+                            <div class="project-category-icon"><i class="fas fa-car"></i></div>
+                            <img src="parking.png" alt="ParkEase Smart Parking">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="experience" class="journey">
+             <div class="container">
+                <div class="section-header text-center">
+                    <span class="badge">Experience</span>
+                    <h2>My <span class="highlight">Journey</span></h2>
+                    <p>A timeline of my professional growth and hands-on experience in technology.</p>
+                </div>
+                
+                <div class="journey-timeline">
+                    <!-- Right Card -->
+                    <div class="journey-item right">
+                        <div class="journey-dot"></div>
+                        <div class="journey-date">2022 &ndash; Present</div>
+                        <div class="journey-card">
+                            <div class="journey-icon"><i class="fas fa-code"></i></div>
+                            <div class="journey-content">
+                                <h3>Full Stack Development</h3>
+                                <span class="journey-subtitle">Academic Projects & Practical Learning</span>
+                                <p>Built end-to-end web applications with scalable architecture and clean code.</p>
+                                <ul>
+                                    <li>Developed a Hotel Booking System with full CRUD functionality and payment simulation.</li>
+                                    <li>Built a Smart Parking Management System using React, Spring Boot, and MySQL.</li>
+                                    <li>Designed and integrated RESTful APIs with secure authentication.</li>
+                                    <li>Applied UI/UX principles for responsive design and usability.</li>
+                                </ul>
+                                <div class="journey-tags">
+                                    <span>React</span><span>Spring Boot</span><span>Java</span><span>MySQL</span><span>REST APIs</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Left Card -->
+                    <div class="journey-item left">
+                        <div class="journey-dot"></div>
+                        <div class="journey-date">2020 &ndash; 2026</div>
+                        <div class="journey-card">
+                            <div class="journey-icon"><i class="fas fa-graduation-cap"></i></div>
+                            <div class="journey-content">
+                                <h3>Education Background</h3>
+                                <span class="journey-subtitle">Academic Journey</span>
+                                <p>Building a strong foundation in Computer Science and Engineering.</p>
+                                <ul>
+                                    <li><strong>B.Tech in CSE</strong> - Sri Venkateswara Engineering College (2022 - 2026) | CGPA: 8.17</li>
+                                    <li><strong>Class XII</strong> - Sri Datta Sai Junior College (2022) | 81%</li>
+                                    <li><strong>Class X</strong> - Z.P Urdu High School (2020) | 94%</li>
+                                </ul>
+                                <div class="journey-tags">
+                                    <span>Computer Science</span><span>Engineering</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+             </div>
+        </section>
+
+        <section id="certifications" class="certifications">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="badge">Achievements</span>
+                    <h2>Licenses & <span class="highlight">Certifications</span></h2>
+                </div>
+                
+                <div class="cert-grid">
+                    <!-- Card 1 -->
+                    <div class="cert-card">
+                        <div class="cert-header">
+                            <div class="cert-icon"><i class="fas fa-sitemap"></i></div>
+                            <div class="cert-title-area">
+                                <h3>Data Structures and Algorithms using Java</h3>
+                                <span class="cert-issuer">Infosys (2025)</span>
+                            </div>
+                        </div>
+                        <div class="cert-badge"><i class="fas fa-check-circle"></i> Verified</div>
+                        <p class="cert-text">Comprehensive study of data structures and algorithms, focusing on their implementation and practical application using Java programming.</p>
+                        <div class="cert-tags">
+                            <span>Java</span><span>Data Structures</span><span>Algorithms</span><span>Problem Solving</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="cert-card">
+                        <div class="cert-header">
+                            <div class="cert-icon"><i class="fas fa-coffee"></i></div>
+                            <div class="cert-title-area">
+                                <h3>Full Stack Foundation - Core Java</h3>
+                                <span class="cert-issuer">L&T EduTech (2024)</span>
+                            </div>
+                        </div>
+                        <div class="cert-badge"><i class="fas fa-check-circle"></i> Certified</div>
+                        <p class="cert-text">Foundational training covering core Java concepts, object-oriented programming, and essential backend skills required for full-stack development.</p>
+                        <div class="cert-tags">
+                            <span>Core Java</span><span>OOP</span><span>Full Stack</span><span>Backend Basics</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="cert-card">
+                        <div class="cert-header">
+                            <div class="cert-icon"><i class="fas fa-mouse-pointer"></i></div>
+                            <div class="cert-title-area">
+                                <h3>User Centric Design for Human Computer Interaction</h3>
+                                <span class="cert-issuer">NPTEL (2026)</span>
+                            </div>
+                        </div>
+                        <div class="cert-badge"><i class="fas fa-check-circle"></i> Certified</div>
+                        <p class="cert-text">Deep dive into human-computer interaction principles, focusing on creating intuitive, accessible, and user-friendly digital experiences.</p>
+                        <div class="cert-tags">
+                            <span>UI/UX</span><span>HCI</span><span>User Centric Design</span><span>Accessibility</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="badge">Contact Me</span>
+                    <h2>Get in <span class="highlight">Touch</span></h2>
+                    <p class="contact-subtitle">I'm always excited to discuss new projects, internship opportunities, and creative ideas. If you're looking for a passionate developer or want to collaborate, feel free to reach out. Let's build something impactful together!</p>
+                </div>
+                
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Let's connect</h3>
+                        <p>Whether you have an exciting project in mind, a potential collaboration, or simply want to say hello &mdash; I'd love to hear from you!</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="far fa-envelope"></i></div>
+                                <div class="contact-text">
+                                    <span class="contact-label">EMAIL</span>
+                                    <span class="contact-val">shaikfayazbasha936@gmail.com</span>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                                <div class="contact-text">
+                                    <span class="contact-label">PHONE</span>
+                                    <span class="contact-val">+91 7396563258</span>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                <div class="contact-text">
+                                    <span class="contact-label">LOCATION</span>
+                                    <span class="contact-val">Bengaluru, India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="#" class="btn btn-outline resume-btn" style="margin-top: 10px; margin-bottom: 30px; border-radius: 12px; background: rgba(139, 92, 246, 0.1); border: none; color: var(--primary-color);">
+                            <i class="far fa-file-pdf"></i> View Resume (PDF) <i class="fas fa-arrow-up-right-from-square" style="font-size: 0.8rem; margin-left: 5px;"></i>
+                        </a>
+
+                        <div class="contact-socials">
+                            <span style="font-size: 0.9rem; color: var(--text-secondary); display: block; margin-bottom: 15px;">Follow me on</span>
+                            <div class="social-icons" style="display: flex; gap: 15px;">
+                                <a href="https://github.com/Fayaz-4?tab=overview&from=2026-03-01&to=2026-03-31" target="_blank" style="width: 45px; height: 45px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: var(--card-bg); border: 1px solid var(--border-color); color: var(--text-secondary);"><i class="fab fa-github"></i></a>
+                                <a href="https://www.linkedin.com/in/shaik-fayaz-basha-745741354" target="_blank" style="width: 45px; height: 45px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: var(--card-bg); border: 1px solid var(--border-color); color: var(--text-secondary);"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                            <input type="hidden" name="access_key" value="c5d7a823-9e87-49fa-8b64-4e107b50837f">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Name</label>
+                                    <input type="text" name="name" id="name" placeholder="Your name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <input type="email" name="email" id="email" placeholder="your@email.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea name="message" id="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary form-submit" style="width: 100%; justify-content: center; border-radius: 12px; padding: 15px;">
+                                <i class="fas fa-paper-plane"></i> Send Message <i class="fas fa-arrow-up-right-from-square" style="font-size: 0.8rem; margin-left: 5px;"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2026 Shaik Fayaz Basha. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
